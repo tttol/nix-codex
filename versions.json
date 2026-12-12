@@ -1,11 +1,11 @@
 {
-  "version": "0.177.1",
+  "version": "0.177.3",
   "x86_64-darwin": {
-    "url": "https://github.com/openai/codex/releases/download/rust-v0.177.1/codex-x86_64-apple-darwin.tar.gz",
-    "hash": "sha256-Mi5/KNlXjAFXpoBYTUsLDW1TmFFZ6FEmqQESHSh48/8="
+    "url": "https://github.com/openai/codex/releases/download/rust-v0.177.3/codex-x86_64-apple-darwin.tar.gz",
+    "hash": "sha256-AaXslIh7KukIeZ3hCmj59+VVXnJalw57JV8+t0rcvvQ="
   },
   "aarch64-darwin": {
-    "url": "https://github.com/openai/codex/releases/download/rust-v0.177.1/codex-aarch64-apple-darwin.tar.gz",
-    "hash": "sha256-+gZA6cJgr22RZcdz5SHBZE1iuaki7tTD1GBLqXudvHw="
+    "url": "https://github.com/openai/codex/releases/download/rust-v0.177.3/codex-aarch64-apple-darwin.tar.gz",
+    "hash": "sha256-9rCqmlR6PlHBYBA+e8ddUHCELomG2bE0tS0l7ktwujQ="
   }
 }
